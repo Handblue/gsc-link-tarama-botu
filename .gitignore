@@ -1,0 +1,22 @@
+# Google OAuth - kişisel kimlik bilgileri
+credentials.json
+token.pickle
+
+# Çalışma zamanı dosyaları
+progress.json
+scanner.log
+indeks_durumu.xlsx
+*.xlsx
+*.csv
+
+# Python
+__pycache__/
+*.py[cod]
+*.pyo
+.env
+venv/
+.venv/
+
+# IDE
+.vscode/
+.idea/
